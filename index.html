@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Key</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,Arial,sans-serif;
+}
+
+body{
+    background:#19153b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    min-height:100vh;
+}
+
+.container{
+    width:100%;
+    max-width:430px;
+    background:#251d56;
+    border:2px solid #3399ff;
+    border-radius:28px;
+    padding:22px;
+    box-shadow:0 0 25px rgba(0,140,255,.25);
+}
+
+.header{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    margin-bottom:25px;
+}
+
+.avatar{
+    width:70px;
+    height:70px;
+    border-radius:18px;
+    object-fit:cover;
+    border:2px solid #3399ff;
+}
+
+.header h1{
+    color:#fff;
+    font-size:30px;
+    margin-bottom:6px;
+}
+
+.header p{
+    color:#c8d8ff;
+    line-height:1.5;
+    font-size:16px;
+}
+
+.info{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:22px;
+}
+
+.box{
+    background:#30276d;
+    border:2px solid #3399ff;
+    border-radius:20px;
+    padding:18px;
+}
+
+.box span{
+    color:#8fc7ff;
+    font-size:13px;
+    letter-spacing:2px;
+}
+
+.box h3{
+    margin-top:8px;
+    color:#fff;
+    font-size:18px;
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.step{
+    background:#30276d;
+    border:2px solid #3399ff;
+    border-radius:20px;
+    padding:18px;
+}
+
+.step.active{
+    border-color:#66c7ff;
+    box-shadow:0 0 15px rgba(80,180,255,.45);
+}
+
+.step small{
+    color:#8fc7ff;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.badge{
+    float:right;
+    padding:5px 14px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.processing{
+    background:#28d17c;
+    color:#fff;
+}
+
+.wait{
+    background:#444a80;
+    color:#fff;
+}
+
+.step h2{
+    color:#fff;
+    margin-top:18px;
+    font-size:20px;
+}
+
+.step p{
+    color:#c8d8ff;
+    margin-top:10px;
+    line-height:1.5;
+}
+
+.guide{
+    margin-top:22px;
+    background:#30276d;
+    border:2px solid #3399ff;
+    border-radius:20px;
+    padding:20px;
+}
+
+.guide h2{
+    color:#fff;
+    margin-bottom:12px;
+}
+
+.guide p{
+    color:#c8d8ff;
+    line-height:1.8;
+}
+
+.button{
+    width:100%;
+    height:58px;
+    margin-top:22px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(90deg,#3399ff,#4fc3ff);
+    color:#fff;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.button:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 18px rgba(0,170,255,.5);
+}
+
+@media(max-width:460px){
+.steps{
+    grid-template-columns:1fr;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<img class="avatar"
+src="https://raw.githubusercontent.com/vanthuan362010-cell/Main/main/Screenshot_2026-06-28-20-44-51-796_com.google.android.googlequicksearchbox-edit.jpg"
+alt="Avatar">
+
+<div>
+<h1>Get Key 🔑</h1>
+<p>Chào mừng mọi người đến với trang web của Sunny Mod.</p>
+</div>
+
+</div>
+
+<div class="info">
+
+<div class="box">
+<span>FLOW</span>
+<h3>4 bước rõ ràng</h3>
+</div>
+
+<div class="box">
+<span>THIẾT BỊ</span>
+<h3>Giữ đúng một phiên</h3>
+</div>
+
+<div class="box">
+<span>TRẠNG THÁI</span>
+<h3>Tự chuyển bước</h3>
+</div>
+
+</div>
+
+<div class="steps">
+
+<div class="step active">
+<small>BƯỚC 1</small>
+<span class="badge processing">Đang xử lý</span>
+<h2>Chọn Key</h2>
+<p>Nhấn nút bên dưới để bắt đầu.</p>
+</div>
+
+<div class="step">
+<small>BƯỚC 2</small>
+<span class="badge wait">Chờ</span>
+<h2>Vượt Link</h2>
+<p>Hoàn thành Link4M.</p>
+</div>
+
+<div class="step">
+<small>BƯỚC 3</small>
+<span class="badge wait">Chờ</span>
+<h2>Xác Thực</h2>
+<p>Hệ thống sẽ tự xác thực.</p>
+</div>
+
+<div class="step">
+<small>BƯỚC 4</small>
+<span class="badge wait">Chờ</span>
+<h2>Nhận Key</h2>
+<p>Key sẽ hiển thị sau khi hoàn tất.</p>
+</div>
+
+</div>
+
+<div class="guide">
+<h2>Hướng dẫn</h2>
+<p>
+1. Nhấn <b>Lấy Key</b>.<br>
+2. Hoàn thành Link4M.<br>
+3. Quay lại trang này để nhận Key.
+</p>
+</div>
+
+<button class="button"
+onclick="window.location.href='https://link4m.net/VO9s9'">
+🔑 LẤY KEY
+</button>
+
+</div>
+
+</body>
+</html>
